@@ -32,7 +32,7 @@ const App = () => {
           setSearchQuery("");
         }}
       />
-      {/* <BookGrid books={filteredBooks} /> */}
+      <BookGrid books={filteredBooks} />
     </div>
   );
 };
