@@ -1,0 +1,66 @@
+[
+    {
+        "title" : "Sample Book 1",
+        "author" : "Author 1",
+        "year" : 2020,
+        "genre" : "Fiction",
+        "link" : "https://example.com/samplebook1",
+        "thumbnail": "./book1.jpg"
+    },
+    {
+        "title" : "Sample Book 2",
+        "author" : "Author 2",
+        "year" : 2020,
+        "genre" : "Horror",
+        "link" : "https://example.com/samplebook1",
+        "thumbnail": "./book1.jpg"
+    },
+    {
+        "title" : "Sample Book 3",
+        "author" : "Author 3",
+        "year" : 2020,
+        "genre" : "Thriller",
+        "link" : "https://example.com/samplebook1",
+        "thumbnail": "./book1.jpg"
+    },
+    {
+        "title" : "Sample Book 3",
+        "author" : "Author 3",
+        "year" : 2020,
+        "genre" : "Mystery",
+        "link" : "https://example.com/samplebook1",
+        "thumbnail": "./book1.jpg"
+    },
+    {
+        "title" : "Sample Book 4",
+        "author" : "Author 4",
+        "year" : 2020,
+        "genre" : "Rom-Com",
+        "link" : "https://example.com/samplebook1",
+        "thumbnail": "./book1.jpg"
+    },
+    {
+        "title" : "Sample Book 5",
+        "author" : "Author 5",
+        "year" : 2020,
+        "genre" : "Fiction",
+        "link" : "https://example.com/samplebook1",
+        "thumbnail": "./book1.jpg"
+    },
+    {
+        "title" : "Sample Book 6",
+        "author" : "Author 6",
+        "year" : 2020,
+        "genre" : "Fiction",
+        "link" : "https://example.com/samplebook1",
+        "thumbnail": "./book1.jpg"
+    },
+    {
+        "title" : "Sample Book 7",
+        "author" : "Author 7",
+        "year" : 2020,
+        "genre" : "Fiction",
+        "link" : "https://example.com/samplebook1",
+        "thumbnail": "./book1.jpg"
+    }
+]
